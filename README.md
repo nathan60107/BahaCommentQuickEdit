@@ -4,7 +4,7 @@
 
 ## 安裝
 1. 安裝使用者腳本管理器，例如 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/)。
-2. 前往 Greasy Fork 安裝本腳本：（發布後補上）
+2. 前往 Greasy Fork 安裝本腳本：https://greasyfork.org/zh-TW/scripts/613165
 
 從 Greasy Fork 安裝後，腳本管理器會自動更新到最新版本。除非要參與開發，否則不需要從本 repo 手動安裝。
 
